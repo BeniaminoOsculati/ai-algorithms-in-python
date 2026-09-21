@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W02/E04_merge.py
+    python3 -m doctest W02/E04_merge.py
 
 No output means every test passed.
 """
@@ -30,4 +30,7 @@ def merge(d1, d2):
     >>> second
     {'a': 17, 'c': 3}
     """
-    return  # YOUR CODE HERE
+    merged = dict(d1)
+    for k, v in d2.items():
+        merged[k] = v
+    return merged

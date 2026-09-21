@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W02/E09_ngram_sweep.py
+    python3 -m doctest W02/E09_ngram_sweep.py
 
 No output means every test passed.
 
@@ -68,7 +68,15 @@ def accuracy(history, k):
     >>> accuracy("", 3)
     0.0
     """
-    return  # YOUR CODE HERE
+    if not history:
+        return 0.0
+    counts = Counter()
+    correct = 0
+    for i, key in enumerate(history):
+        if predict(counts, history[:i], k) == key:
+            correct += 1
+        update(counts, history[:i], key, k)
+    return correct / len(history)
 
 
 def sweep(history, ks=range(1, 9)):
@@ -77,7 +85,7 @@ def sweep(history, ks=range(1, 9)):
     >>> sweep("fdfdfdfdfd", [1, 2, 3])
     {1: 0.9, 2: 0.8, 3: 0.8}
     """
-    return  # YOUR CODE HERE
+    return {k: accuracy(history, k) for k in ks}
 
 
 if __name__ == "__main__":
@@ -89,4 +97,16 @@ if __name__ == "__main__":
         print(f"  n = {k + 1:2d}  (k = {k})   {score:.1%}")
 
 
-# ANSWER: (the QUESTION is at the top of this file)
+# ANSWER:
+#  n =  2  (k = 1)   87.5%
+#  n =  3  (k = 2)   87.2%
+#  n =  4  (k = 3)   86.8%
+#  n =  5  (k = 4)   86.3%
+#  n =  6  (k = 5)   86.0%
+#  n =  7  (k = 6)   85.3%
+#  n =  8  (k = 7)   84.2%
+#  n =  9  (k = 8)   83.0%
+
+# with a lower number the guess is simple but not so efficient, so not high accuracy
+# on the other hand with too many guess number is to big and difficult to find common paths
+# the "good" solution stays in between

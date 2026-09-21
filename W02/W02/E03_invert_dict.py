@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W02/E03_invert_dict.py
+    python3 -m doctest W02/E03_invert_dict.py
 
 No output means every test passed.
 
@@ -31,7 +31,10 @@ def invert_dict(d):
     >>> invert_dict({"a": 1, "b": 1})
     {1: 'b'}
     """
-    return  # YOUR CODE HERE
+    return {value: key for key, value in d.items()}
 
 
-# ANSWER: (the QUESTION is at the top of this file)
+# ANSWER: in the last example the value is the same for the 2 entrie,
+# once the first key value is inverted we're adding again another value
+# to the same key, this cause an over write on the original value.
+# As result we have only the last value

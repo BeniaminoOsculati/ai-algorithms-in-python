@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W02/E06_group_by.py
+    python3 -m doctest W02/E06_group_by.py
 
 No output means every test passed.
 """
@@ -24,4 +24,7 @@ def group_by_first_letter(words):
     >>> group_by_first_letter(["one"])
     {'o': ['one']}
     """
-    return  # YOUR CODE HERE
+    groups = defaultdict(list)
+    for word in words:
+        groups[word[0]].append(word)
+    return dict(groups)

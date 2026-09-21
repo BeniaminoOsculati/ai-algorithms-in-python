@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W02/E05_tally.py
+    python3 -m doctest W02/E05_tally.py
 
 No output means every test passed.
 """
@@ -22,7 +22,13 @@ def tally(xs):
     >>> tally("banana")
     {'b': 1, 'a': 3, 'n': 2}
     """
-    return  # YOUR CODE HERE
+    count = dict()
+    for k in xs:
+        if k in count:
+            count[k] = count[k] + 1
+        else:
+            count[k] = 1
+    return count
 
 
 def tally_counter(xs):
@@ -44,4 +50,4 @@ def tally_counter(xs):
     >>> tally_counter("banana")["z"]
     0
     """
-    return  # YOUR CODE HERE
+    return Counter(xs)

@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W02/E08_save_history.py
+    python3 -m doctest W02/E08_save_history.py
 
 No output means every test passed.
 
@@ -34,7 +34,7 @@ def history_path(student_id):
     >>> history_path("12345678").parent.name
     'data'
     """
-    return  # YOUR CODE HERE
+    return  DATA / f"history_{student_id}.txt"
 
 
 def save_history(history, student_id):
@@ -49,7 +49,8 @@ def save_history(history, student_id):
     ddff
     >>> history_path("testA").unlink()
     """
-    return  # YOUR CODE HERE
+    with open(history_path(student_id), "a") as f:
+        f.write(f"{history}\n")
 
 
 def load_histories(student_id):
@@ -69,7 +70,11 @@ def load_histories(student_id):
     >>> load_histories("nobody_at_all")
     []
     """
-    return  # YOUR CODE HERE
+    path = history_path(student_id)
+    if not path.exists():
+        return []
+    with open(path) as f:
+        return [line.strip() for line in f]
 
 
 def total_keys(student_id):
@@ -84,4 +89,7 @@ def total_keys(student_id):
     >>> total_keys("nobody_at_all")
     0
     """
-    return  # YOUR CODE HERE
+    sum = 0
+    for session in load_histories(student_id):
+        sum += len(session)
+    return sum
