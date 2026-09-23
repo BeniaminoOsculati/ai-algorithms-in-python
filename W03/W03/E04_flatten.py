@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W03/E04_flatten.py
+    python3 -m doctest W03/E04_flatten.py
 
 No output means every test passed.
 """
@@ -26,4 +26,10 @@ def flatten(items):
     >>> flatten([[[[7]]]])
     [7]
     """
-    return  # YOUR CODE HERE
+    flat_items = []
+    for item in items:
+        if isinstance(item, list):
+            flat_items.extend(flatten(item))
+        else:
+            flat_items.append(item)
+    return flat_items

@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W03/E03_nested_sum.py
+    python3 -m doctest W03/E03_nested_sum.py
 
 No output means every test passed.
 """
@@ -27,4 +27,10 @@ def nested_sum(items):
     >>> nested_sum([[[[7]]]])
     7
     """
-    return  # YOUR CODE HERE
+    total = 0
+    for item in items:
+        if isinstance(item, list):
+            total += nested_sum(item)
+        else:
+            total += item
+    return total

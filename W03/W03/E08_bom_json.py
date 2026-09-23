@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W03/E08_bom_json.py
+    python3 -m doctest W03/E08_bom_json.py
 
 No output means every test passed.
 """
@@ -36,7 +36,8 @@ def load_bom(filename):
     >>> round(unit_total(bom, key="cost"), 2)
     279.6
     """
-    return  # YOUR CODE HERE
+    with open(DATA / filename) as f:
+        return json.load(f)
 
 
 def repriced(node, material, factor):
@@ -60,7 +61,13 @@ def repriced(node, material, factor):
     >>> round(unit_total(bom, key="cost"), 2)
     279.6
     """
-    return  # YOUR CODE HERE
+    new = dict(node)
+    if "children" not in node:
+        if node["material"] == material:
+            new["cost"] = node["cost"] * factor
+        return new
+    new["children"] = [repriced(n, material, factor) for n in node["children"]]
+    return new
 
 
 def save_bom(bom, path):
@@ -84,4 +91,5 @@ def save_bom(bom, path):
     >>> round(unit_total(reloaded, key="cost"), 2)
     295.46
     """
-    return  # YOUR CODE HERE
+    with open(path, "w") as f:
+        json.dump(bom, f, indent=4)

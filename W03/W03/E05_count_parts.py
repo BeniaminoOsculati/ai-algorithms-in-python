@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W03/E05_count_parts.py
+    python3 -m doctest W03/E05_count_parts.py
 
 No output means every test passed.
 """
@@ -39,7 +39,12 @@ def count_parts(node):
     >>> count_parts(bicycle["children"][0]["children"][1])   # one spoke
     1
     """
-    return  # YOUR CODE HERE
+    if "children" not in node:
+        return 1
+    count = 0
+    for n in node["children"]:
+        count += (count_parts(n) * n["qty"])
+    return count
 
 
 def deepest(node):
@@ -55,4 +60,9 @@ def deepest(node):
     >>> deepest(bicycle["children"][1])
     0
     """
-    return  # YOUR CODE HERE
+    if "children" not in node:
+        return 0
+    biggest = 0
+    for n in node["children"]:
+        biggest = max(biggest, deepest(n))
+    return biggest + 1

@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W03/E07_part_paths.py
+    python3 -m doctest W03/E07_part_paths.py
 
 No output means every test passed.
 """
@@ -53,7 +53,13 @@ def part_paths(node, prefix=""):
     >>> part_paths(bicycle["children"][1])
     ['frame']
     """
-    return  # YOUR CODE HERE
+    prefix = f"{prefix}/{node['name']}" if prefix else node["name"]
+    result = []
+    if "children" not in node:
+        return [prefix]
+    for n in node["children"]:
+        result.extend(part_paths(n, prefix))
+    return result
 
 
 def find_part(node, path):
@@ -70,4 +76,14 @@ def find_part(node, path):
         ...
     KeyError: 'bicycle/wheel/axle'
     """
-    return  # YOUR CODE HERE
+    first, _, rest = path.partition("/")
+    if first == node["name"]:
+        if rest == "":
+            return node
+        else:
+            for n in node.get("children", []):
+                try:
+                    return find_part(n, rest)
+                except KeyError:
+                    pass
+    raise KeyError(path)

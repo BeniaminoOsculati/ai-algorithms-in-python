@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W03/E02_sort_by_key.py
+    python3 -m doctest W03/E02_sort_by_key.py
 
 No output means every test passed.
 
@@ -27,7 +27,7 @@ def sort_by_mass(pairs):
     >>> parts
     [('frame', 2200), ('spoke', 5)]
     """
-    return  # YOUR CODE HERE
+    return sorted(pairs, key=lambda el: el[1])
 
 
 def heaviest(pairs):
@@ -40,7 +40,7 @@ def heaviest(pairs):
     >>> heaviest([("spoke", 5)])
     'spoke'
     """
-    return  # YOUR CODE HERE
+    return max(pairs, key=lambda el: el[1])[0]
 
 
-# ANSWER: (the QUESTION is at the top of this file)
+# ANSWER: because the .sort() works in place and returns None as value, so we're saving None in xs variables

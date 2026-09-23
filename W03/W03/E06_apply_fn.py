@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W03/E06_apply_fn.py
+    python3 -m doctest W03/E06_apply_fn.py
 
 No output means every test passed.
 
@@ -39,7 +39,7 @@ def apply_fn_to_list(fn, L):
     >>> apply_fn_to_list(len, [])
     []
     """
-    return  # YOUR CODE HERE
+    return [fn(el) for el in L]
 
 
 def apply_fn_to_list_gen(fn, g):
@@ -66,7 +66,8 @@ def apply_fn_to_list_gen(fn, g):
     >>> [next(squares) for _ in range(6)]
     [0, 1, 4, 9, 16, 25]
     """
-    return  # YOUR CODE HERE
+    for el in g:
+        yield fn(el)
 
 
 # Python has both of these built in, as `map`. It is the lazy one: `map` returns
@@ -81,4 +82,5 @@ def apply_fn_to_list_gen(fn, g):
 # keep `map` for the lazy one.
 
 
-# ANSWER: (the QUESTION is at the top of this file)
+# ANSWER: because with yield we're just computing and generating the elements visited, nothing is touched until someone is calling the elements.
+# so for the first function we're building the whole list before it returns, with naturals() it will result in infinite loop
