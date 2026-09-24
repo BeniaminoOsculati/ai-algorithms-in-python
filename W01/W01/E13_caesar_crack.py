@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W01/E13_caesar_crack.py
+    python3 -m doctest W01/E13_caesar_crack.py
 
 No output means every test passed.
 
@@ -76,4 +76,10 @@ def crack(s):
     return best_text
 
 
-# ANSWER: (the QUESTION is at the top of this file)
+# ANSWER: the score only counts common letters so it has no idea whether the
+# the result is made of real worlds. It's just comparing with common letters
+# in english words, but with "hello world" there are no common letters.
+# To solve we need to implement something that actually knows what english looks
+# like and not only flat common letters. We can use a dictionary or better statistics
+# to compute common pairs of words (for example) or simply a longer message so that
+# we can have enough data to work with

@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W01/E03_slices.py
+    python3 -m doctest W01/E03_slices.py
 
 No output means every test passed.
 """

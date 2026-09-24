@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W01/E02_first_last.py
+    python3 -m doctest W01/E02_first_last.py
 
 No output means every test passed.
 """

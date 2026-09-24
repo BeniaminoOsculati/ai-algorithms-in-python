@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W01/E11_rotate.py
+    python3 -m doctest W01/E11_rotate.py
 
 No output means every test passed.
 """

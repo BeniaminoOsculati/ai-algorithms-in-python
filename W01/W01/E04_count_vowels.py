@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W01/E04_count_vowels.py
+    python3 -m doctest W01/E04_count_vowels.py
 
 No output means every test passed.
 """

@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W01/E14_newton_cbrt.py
+    python3 -m doctest W01/E14_newton_cbrt.py
 
 No output means every test passed.
 """
