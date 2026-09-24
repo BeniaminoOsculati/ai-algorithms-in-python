@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W04/E03_is_hashable.py
+    python3 -m doctest W04/E03_is_hashable.py
 
 No output means every test passed.
 
@@ -45,7 +45,11 @@ def is_hashable(x):
     >>> is_hashable((1, [2, 3]))
     False
     """
-    return  # YOUR CODE HERE
+    try:
+        hash(x)
+        return True
+    except:
+        return False
 
 
-# ANSWER: (the QUESTION is at the top of this file)
+# ANSWER: some object are unhashable, so it's not possible to hash a list

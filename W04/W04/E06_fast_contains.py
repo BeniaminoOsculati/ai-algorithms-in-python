@@ -2,12 +2,12 @@
 
 Run the tests:
 
-    python -m doctest W04/E06_fast_contains.py
+    python3 -m doctest W04/E06_fast_contains.py
 
 No output means every test passed. Then run it as a program to get the table
 you need for the answer at the bottom:
 
-    python W04/E06_fast_contains.py
+    python3 W04/E06_fast_contains.py
 
 E01 left one method out of SimpleDict on purpose. `key in d` works anyway,
 because Python falls back on `__iter__` and compares every key in turn -- so
@@ -143,7 +143,11 @@ class SimpleDict:
         >>> all((p in slow) == (p in fast) for p in probe)
         True
         """
-        return  # YOUR CODE HERE
+        bucket = self._bucket(key)
+        for k, v in bucket:
+            if k == key:
+                return True
+        return False
 
 
 # Given: the measuring. You do not have to understand it, but the comments say
@@ -212,4 +216,21 @@ if __name__ == "__main__":
         row(n)
 
 
-# ANSWER: (the QUESTION is at the top of this file)
+# EXECUTION:
+#       |    PairListDict |SimpleDict (E01) |  + __contains__
+#     n | present  absent | present  absent | present  absent
+#   500 |     4.3     7.9 |    11.9    28.4 |    0.12    0.11
+#  2000 |    17.6    31.9 |    50.2   106.8 |    0.10    0.09
+#  8000 |    73.5   133.4 |   223.3   422.5 |    0.12    0.10
+
+# ANSWER:
+# 1. E01 has no __contains__ so it's doing a linear search comparing keys one by one
+#    so it's implementing a linear search with O(n)
+# 2. for the two columns we don't have __contains__ so to check a present key it's linear
+#    scan so the time changes based on where the key is in the array (n/2), for the absent key
+#    the is constant as it should every key present in the array so (n). With the third
+#    column we've the method __contains__ available so it goes straight to the key without
+#    iterating, dropping the time to O(1)
+# 3. Writing __contains__, on the first column we have the hash in place but implementing
+#    this type of strucutre is useful only if you can use in with a direct lookup on the
+#    key, so here it's where __contains__ becomes fundamental

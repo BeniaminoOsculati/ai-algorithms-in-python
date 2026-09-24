@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W04/E04_string_collision.py
+    python3 -m doctest W04/E04_string_collision.py
 
 No output means every test passed.
 
@@ -52,7 +52,14 @@ def find_collision(words, capacity):
     >>> find_collision([], 8) is None
     True
     """
-    return  # YOUR CODE HERE
+    buckets = dict()
+    for word in words:
+        bucket = bucket_index(word, capacity)
+        if bucket in buckets:
+            return (buckets[bucket], word)
+        else:
+            buckets[bucket] = word
+    return None
 
 
 if __name__ == "__main__":
