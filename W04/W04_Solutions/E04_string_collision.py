@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W04_Solutions/E04_string_collision.py
+    python3 -m doctest W04_Solutions/E04_string_collision.py
 
 No output means every test passed.
 

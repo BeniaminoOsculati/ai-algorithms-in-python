@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W02_Solutions/E04_merge.py
+    python3 -m doctest W02_Solutions/E04_merge.py
 
 No output means every test passed.
 """

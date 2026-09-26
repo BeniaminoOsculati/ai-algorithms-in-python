@@ -2,21 +2,21 @@
 
 Play against each of the three models in turn, and see which one beats you:
 
-    python W02/E01_oracle.py --no-information      # ignores you completely
-    python W02/E01_oracle.py --no-3-repeats        # one hand-written rule
-    python W02/E01_oracle.py --n-gram 5           # counts, and learns
+    python3 W02/E01_oracle.py --no-information      # ignores you completely
+    python3 W02/E01_oracle.py --no-3-repeats        # one hand-written rule
+    python3 W02/E01_oracle.py --n-gram 5           # counts, and learns
 
 Type f or d as randomly as you can. Any other key ends the game.
 
 The learned counts can outlive the program:
 
-    python W02/E01_oracle.py --write me.txt        # save what it learned
-    python W02/E01_oracle.py --read me.txt         # start knowing it
-    python W02/E01_oracle.py --read-write me.txt   # both: keep improving
+    python3 W02/E01_oracle.py --write me.txt        # save what it learned
+    python3 W02/E01_oracle.py --read me.txt         # start knowing it
+    python3 W02/E01_oracle.py --read-write me.txt   # both: keep improving
 
 Run its tests with:
 
-    python -m doctest W02/E01_oracle.py
+    python3 -m doctest W02/E01_oracle.py
 
 Nothing in this file is your work, so read as much or as little of it as you
 like. The command line handling at the bottom uses `argparse`, which we do

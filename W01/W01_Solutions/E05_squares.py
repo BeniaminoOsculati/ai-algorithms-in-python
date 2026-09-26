@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W01_Solutions/E05_squares.py
+    python3 -m doctest W01_Solutions/E05_squares.py
 
 No output means every test passed.
 """

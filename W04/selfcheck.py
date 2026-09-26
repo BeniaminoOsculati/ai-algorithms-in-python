@@ -1,7 +1,7 @@
 """Check your work before you submit it.
 
-    python selfcheck.py W01            # a whole week
-    python selfcheck.py W01/E01_first_last.py   # one problem
+    python3 selfcheck.py W01            # a whole week
+    python3 selfcheck.py W01/E01_first_last.py   # one problem
 
 It reports three things:
 

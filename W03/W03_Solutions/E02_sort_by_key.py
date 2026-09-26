@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W03_Solutions/E02_sort_by_key.py
+    python3 -m doctest W03_Solutions/E02_sort_by_key.py
 
 No output means every test passed.
 

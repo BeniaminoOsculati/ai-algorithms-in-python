@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W03_Solutions/E03_nested_sum.py
+    python3 -m doctest W03_Solutions/E03_nested_sum.py
 
 No output means every test passed.
 """

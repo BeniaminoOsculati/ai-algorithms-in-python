@@ -23,7 +23,7 @@ def newton_sqrt(x, tol=1e-10):
     >>> round(newton_sqrt(2), 6)
     1.414214
     >>> newton_sqrt(0)
-        0.0
+    0.0
     >>> round(newton_sqrt(16), 6)
     4.0
     >>> newton_sqrt(0)

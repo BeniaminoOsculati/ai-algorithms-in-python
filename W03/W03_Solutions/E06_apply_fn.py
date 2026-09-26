@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W03_Solutions/E06_apply_fn.py
+    python3 -m doctest W03_Solutions/E06_apply_fn.py
 
 No output means every test passed.
 

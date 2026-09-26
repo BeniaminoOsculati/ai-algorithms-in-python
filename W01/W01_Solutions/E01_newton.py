@@ -2,7 +2,7 @@
 
 This is Newton's algorithm from the lecture, complete. Run its tests:
 
-    python -m doctest W01_Solutions/E01_newton.py
+    python3 -m doctest W01_Solutions/E01_newton.py
 
 No output means every test passed. That silence is the whole point: doctest
 only speaks up when something is wrong.

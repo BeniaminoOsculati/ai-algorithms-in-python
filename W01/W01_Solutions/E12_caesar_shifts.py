@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W01_Solutions/E12_caesar_shifts.py
+    python3 -m doctest W01_Solutions/E12_caesar_shifts.py
 
 No output means every test passed.
 """

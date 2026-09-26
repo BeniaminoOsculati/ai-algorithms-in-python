@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W03_Solutions/E05_count_parts.py
+    python3 -m doctest W03_Solutions/E05_count_parts.py
 
 No output means every test passed.
 """

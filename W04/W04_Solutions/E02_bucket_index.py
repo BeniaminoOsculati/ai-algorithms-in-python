@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W04_Solutions/E02_bucket_index.py
+    python3 -m doctest W04_Solutions/E02_bucket_index.py
 
 No output means every test passed.
 """

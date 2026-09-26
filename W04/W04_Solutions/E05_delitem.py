@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W04_Solutions/E05_delitem.py
+    python3 -m doctest W04_Solutions/E05_delitem.py
 
 No output means every test passed.
 

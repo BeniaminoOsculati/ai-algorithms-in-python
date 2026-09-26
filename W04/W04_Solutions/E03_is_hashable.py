@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W04_Solutions/E03_is_hashable.py
+    python3 -m doctest W04_Solutions/E03_is_hashable.py
 
 No output means every test passed.
 

@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W02/E02_get_or.py
+    python3 -m doctest W02/E02_get_or.py
 
 No output means every test passed.
 """

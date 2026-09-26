@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W01_Solutions/E09_hailstones.py
+    python3 -m doctest W01_Solutions/E09_hailstones.py
 
 No output means every test passed.
 """

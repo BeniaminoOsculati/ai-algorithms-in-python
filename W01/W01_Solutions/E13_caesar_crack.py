@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W01_Solutions/E13_caesar_crack.py
+    python3 -m doctest W01_Solutions/E13_caesar_crack.py
 
 No output means every test passed.
 

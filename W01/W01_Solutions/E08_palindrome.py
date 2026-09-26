@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W01_Solutions/E08_palindrome.py
+    python3 -m doctest W01_Solutions/E08_palindrome.py
 
 No output means every test passed.
 """

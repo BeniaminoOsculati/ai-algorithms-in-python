@@ -2,13 +2,13 @@
 
 This is the bill of materials from the lecture, complete. Run its tests:
 
-    python -m doctest W03_Solutions/E01_bom.py
+    python3 -m doctest W03_Solutions/E01_bom.py
 
 No output means every test passed.
 
 Then run it as a program, which prints the answers the scrap merchant wanted:
 
-    python W03_Solutions/E01_bom.py
+    python3 W03_Solutions/E01_bom.py
 
 Read `unit_mass` until you are happy that the two cases are right: a part we
 buy returns its own mass, and a part we build sums its children. That is the

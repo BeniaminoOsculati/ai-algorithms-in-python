@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W02_Solutions/E03_invert_dict.py
+    python3 -m doctest W02_Solutions/E03_invert_dict.py
 
 No output means every test passed.
 

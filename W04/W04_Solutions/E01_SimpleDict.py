@@ -6,13 +6,13 @@ This file contains two classes discussed in the lecture:
 
 To run tests:
 
-    python -m doctest W04_Solutions/E01_SimpleDict.py
+    python3 -m doctest W04_Solutions/E01_SimpleDict.py
 
 (Remember, if there is no output, everything passed.)
 
 To run the file as a program, which will run the timing tests:
 
-    python W04_Solutions/E01_SimpleDict.py
+    python3 W04_Solutions/E01_SimpleDict.py
 
 """
 

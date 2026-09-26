@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W02_Solutions/E07_key_stats.py
+    python3 -m doctest W02_Solutions/E07_key_stats.py
 
 No output means every test passed.
 

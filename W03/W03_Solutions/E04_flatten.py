@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W03_Solutions/E04_flatten.py
+    python3 -m doctest W03_Solutions/E04_flatten.py
 
 No output means every test passed.
 """

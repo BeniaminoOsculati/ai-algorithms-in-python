@@ -4,7 +4,7 @@ You need three ways of running Python this semester.
 
 1. As a script. In a terminal, in the folder that contains W00:
 
-       python W00/E01_test.py
+       python3 W00/E01_test.py
 
    Two lines should print, and no error. Later, we will use `python -m doctest` also.
 

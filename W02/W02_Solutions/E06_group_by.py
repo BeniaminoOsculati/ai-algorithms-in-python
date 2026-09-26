@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W02_Solutions/E06_group_by.py
+    python3 -m doctest W02_Solutions/E06_group_by.py
 
 No output means every test passed.
 """
