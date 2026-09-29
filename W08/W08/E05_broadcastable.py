@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W08/E05_broadcastable.py
+    python3 -m doctest W08/E05_broadcastable.py
 
 No output means every test passed.
 
@@ -33,5 +33,8 @@ def is_broadcastable(X, Y):
     >>> is_broadcastable(np.zeros((2, 3)), np.zeros((4, 3)))
     False
     """
-    return  # YOUR CODE HERE
+    for x, y in zip(reversed(X.shape), reversed(Y.shape)):
+        if x != y and x != 1 and y != 1:
+            return False
+    return True
 

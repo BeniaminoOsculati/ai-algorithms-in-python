@@ -2,14 +2,14 @@
 
 Run the tests:
 
-    python -m doctest W08/E02_vectorise.py
+    python3 -m doctest W08/E02_vectorise.py
 
 No output means every test passed.
 
 You do not have to do anything special to make a function work on an array.
 Write it for a number, and if the only operations inside are arithmetic, it
 works on an array too, element by element. That is vectorisation, and it is
-why Numpy code so often has no loop in it.
+why Numpy code so often has no loop in it
 
 Run the file (not the doctests) to write softplus.png and look at the curve.
 """
@@ -39,7 +39,7 @@ def softplus(x):
     >>> np.round(softplus(np.array([-2.0, 0.0, 2.0, 5.0])), 3)
     array([0.127, 0.693, 2.127, 5.007])
     """
-    return  # YOUR CODE HERE
+    return np.log(1 + np.exp(x))
 
 
 # Given: the plot. Notice that it never loops: linspace makes 200 x values,

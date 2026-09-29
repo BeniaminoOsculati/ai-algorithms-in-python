@@ -4,7 +4,7 @@ Not an exercise. Run once; the images are cached in data/photos/.
 Each source photo is saved at three sizes, so we know in advance which
 pairs *ought* to come out as most similar.
 
-    python prep_data.py
+    python3 prep_data.py
 """
 from pathlib import Path
 from urllib.request import urlretrieve

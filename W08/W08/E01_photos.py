@@ -2,9 +2,9 @@
 
 Run it, run its doctests, read it. Nothing here is left for you to write.
 
-    python prep_data.py          # once, to fetch the photos
-    python E01_photos.py         # find each photo's nearest neighbours
-    python -m doctest E01_photos.py
+    python3 prep_data.py          # once, to fetch the photos
+    python3 E01_photos.py         # find each photo's nearest neighbours
+    python3 -m doctest E01_photos.py
 
 The doctests below run on small hand-made arrays, so they work whether or
 not the photos have been downloaded.

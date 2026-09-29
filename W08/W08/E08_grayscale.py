@@ -2,13 +2,13 @@
 
 Run the tests:
 
-    python -m doctest W08/E08_grayscale.py
+    python3 -m doctest W08/E08_grayscale.py
 
 No output means every test passed. Then run the file itself, which needs
 the photos:
 
-    python prep_data.py
-    python E08_grayscale.py
+    python3 prep_data.py
+    python3 E08_grayscale.py
 
 A grey pixel is a weighted average of the red, green and blue values of the
 colour pixel. The eye is far more sensitive to green than to blue, so the
@@ -48,7 +48,7 @@ def to_gray(image):
     >>> round(float(to_gray(green)[0, 0]), 2)
     182.38
     """
-    return  # YOUR CODE HERE
+    return  image @ WEIGHTS
 
 
 # Given: the picture. cmap="gray" tells imshow to read the single number per

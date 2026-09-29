@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W08/E03_broadcast.py
+    python3 -m doctest W08/E03_broadcast.py
 
 No output means every test passed.
 
@@ -40,7 +40,7 @@ def combine(A, b, c, d):
     array([[  2.,   3., 104.],
            [ 15.,  16., 117.]])
     """
-    return  # YOUR CODE HERE
+    return A + b.reshape(-1, 1) + c + d
 
 
 def times_table(n):
@@ -52,10 +52,16 @@ def times_table(n):
     array([[1, 2, 3],
            [2, 4, 6],
            [3, 6, 9]])
-    >>> times_table(5)[4, 4]
+    >>> int(times_table(5)[4, 4])
     25
     """
-    return  # YOUR CODE HERE
+    return np.arange(1, n + 1).reshape(-1, 1) * np.arange(1, n + 1)
 
 
-# ANSWER: (the QUESTION is at the top of this file)
+# ANSWER: b has to be computed as a column, b has n entries but gets lined up against A's last axis so:
+# A: (n,m)
+# b:   (n,) -> if n and m differ it gets error
+# with the reshape of b it turns into (n,1) which works for the example above for the stretching mecanism
+# for c it works well beacuse numpy is shaping from the right, so shape (m,) is considered (1, m) and so:
+# A: (n,m)
+# c:   (m) -> A's last axis, m == m so it works 

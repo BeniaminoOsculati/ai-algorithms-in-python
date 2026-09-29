@@ -2,13 +2,13 @@
 
 Run the tests:
 
-    python -m doctest W08/E06_heatmap.py
+    python3 -m doctest W08/E06_heatmap.py
 
 No output means every test passed. Then run the file itself to write
 distances.png, which needs the photos:
 
-    python prep_data.py
-    python E06_heatmap.py
+    python3 prep_data.py
+    python3 E06_heatmap.py
 
 The lecture compared one photo against all the others. Here we want all
 against all: an n by n table whose entry (i, j) is the distance from photo i
@@ -42,7 +42,7 @@ def distance_matrix(X):
     array([[0., 3.],
            [3., 0.]])
     """
-    return  # YOUR CODE HERE
+    return cdist(X, X)
 
 
 # Given: the picture. imshow draws a 2-D array as an image, one pixel per
@@ -77,4 +77,5 @@ if __name__ == "__main__":
     main()
 
 
-# ANSWER: (the QUESTION is at the top of this file)
+# ANSWER: the dark diagonal is draw like this as it's every photo distance to itself.
+# This means that the distance is 0 and imshow is mapping the lowest value with a dark colour scale

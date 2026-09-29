@@ -2,13 +2,13 @@
 
 Run the tests:
 
-    python -m doctest W08/E07_brightness.py
+    python3 -m doctest W08/E07_brightness.py
 
 No output means every test passed. Then run the file itself, which needs
 the photos:
 
-    python prep_data.py
-    python E07_brightness.py
+    python3 prep_data.py
+    python3 E07_brightness.py
 
 A photo's brightness is just the mean of all its numbers, across height,
 width and all three colour channels at once. Sorting by it introduces the
@@ -30,7 +30,7 @@ def brightness(image):
     >>> brightness(np.zeros((4, 4, 3), dtype=np.uint8))
     0.0
     """
-    return  # YOUR CODE HERE
+    return float(image.mean())
 
 
 def darkest_first(names, values):
@@ -44,7 +44,7 @@ def darkest_first(names, values):
     >>> darkest_first(["a", "b", "c"], [1.0, 2.0, 3.0])
     array(['a', 'b', 'c'], dtype='<U1')
     """
-    return  # YOUR CODE HERE
+    return np.array(names)[np.argsort(values)]
 
 
 def main():
