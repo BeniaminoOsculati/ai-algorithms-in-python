@@ -68,6 +68,7 @@ def fewest_presses(target):
     return len(presses(target)) - 1
 
 
-# ANSWER: the only problem with the change from 100 to 10000 here is the computational time, as with more digits it will grow in time.
-# I suppose that the problem is trying to highlight the problem if we've an odd number (like 10001), in that case it with the set of operations
-# available we can only land in an even number and so the program will run forever
+# ANSWER: the number of states BFS explores grows exponentially with the number of presses:
+# about ×2 per press here, and 3^k without the visited check.
+# There will also be a problem if we've an odd number (like 10001), in that case, with the set of operations
+# available, we can only land in an even number and so the program will run forever

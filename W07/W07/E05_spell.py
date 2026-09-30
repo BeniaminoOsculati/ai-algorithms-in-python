@@ -42,7 +42,7 @@ def suggest(word, words, n=3):
     return [w for _, w in scored[:n]]
 
 
-# ANSWER: with the sort of tuples in python it will order by distance and, on same distances, by alphabetical value of the word.
-# In this case we can have the output sorted with those 2 critiria. If we change that it will be a problem with the tests, as
-# the expected oreder follows also the alphabetical one but most important with this implementation we've a predictable output,
-# even for same distances, that we can't have otherwise
+# ANSWER: with the sort of tuples in python it will order by distance and, on same distances,
+# by alphabetical value of the word. In this case we can have the output sorted with those 2 criteria.
+# Tied words would keep their order from the input list (e.g. cart instead of bat),
+# and that's only a problem for the test, not the function

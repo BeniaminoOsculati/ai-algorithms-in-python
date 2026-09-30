@@ -79,5 +79,5 @@ def switch_rate(history):
     return count / (len(history) - 1)
 
 
-# ANSWER: 0.5 as with a long run they'll become independent
-# this means that with 2 options you've 1/2 as possibility
+# ANSWER: 0.5 as each key is an independent 50/50 choice,
+# so the chance it differs from the one before is 1/2

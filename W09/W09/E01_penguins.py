@@ -2,9 +2,9 @@
 
 Run it, run its doctests, read it. Nothing here is left for you to write.
 
-    python E01_penguins.py              # the whole experiment
-    python E01_penguins.py --fresh      # ignore the checkpoint and redo it
-    python -m doctest E01_penguins.py
+    python3 E01_penguins.py              # the whole experiment
+    python3 E01_penguins.py --fresh      # ignore the checkpoint and redo it
+    python3 -m doctest E01_penguins.py
 
 It writes five files next to this one:
 

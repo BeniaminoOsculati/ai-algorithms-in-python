@@ -77,5 +77,5 @@ if __name__ == "__main__":
     main()
 
 
-# ANSWER: the dark diagonal is draw like this as it's every photo distance to itself.
+# ANSWER: the dark diagonal is drawn like this as it's every photo distance to itself.
 # This means that the distance is 0 and imshow is mapping the lowest value with a dark colour scale

@@ -34,7 +34,7 @@ def invert_dict(d):
     return {value: key for key, value in d.items()}
 
 
-# ANSWER: in the last example the value is the same for the 2 entrie,
+# ANSWER: in the last example the value is the same for the 2 entries,
 # once the first key value is inverted we're adding again another value
 # to the same key, this cause an over write on the original value.
 # As result we have only the last value

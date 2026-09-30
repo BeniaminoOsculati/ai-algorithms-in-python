@@ -76,18 +76,14 @@ def dtw_symbols(a, b):
     return D[-1][-1]
 
 
-# ANSWER 1: with tol = 0 every comparison of measured floats fails, so every
-# cost is 1 and the distance stops depending on the values at all --- 1.0
-# against 1.05 scores the same as 1.0 against 999.0. `tol` restores a little of
-# the meaning, but only a little: it turns a distance into a yes-or-no at one
-# arbitrary threshold, and 1.0 against 1.05 still scores the same as 1.0
-# against 999.0 once both are outside it. DTW's `abs(x - y)` keeps the
-# magnitude, which is the whole reason it exists.
+# ANSWER 1: With tol = 0, any two different numbers are treated as equally wrong.
+# So 1.0 vs 1.05 gets the same score as 1.0 vs 999.0.
+# Every pair of different numbers costs 1, so the distance just counts mismatched positions and ignores the values
+# Adding tol helps a bit, but it still creates a simple pass/fail check. 
+# DTW's abs(x - y) is better because it uses the actual size of the difference.
 
-# ANSWER 2: DTW has no deletion. Going down or right reuses a value rather than
-# dropping it, so a repeated letter is free: the second "o" of "bookkeeper"
-# matches the single "o" of "bokeper" at no cost, and likewise for "kk" and
-# "ee". DTW therefore cannot see doubled letters at all, which is exactly the
-# mistake spellcheckers most need to catch. It is the wrong tool here, and not
-# because it is worse --- being blind to a held note is what makes it right for
-# a time series.
+# ANSWER 2: DTW cannot properly detect extra or missing repeated letters.
+# DTW has no delete step: it can match the same letter again for free.
+# "bookkeeper" and "bokeper" match with a distance of exactly 0.
+# That makes DTW a poor choice for spell checking, because repeated letters are common
+# mistakes you want to catch. Its flexibility is useful for time series, but not for words.

@@ -48,8 +48,10 @@ def is_hashable(x):
     try:
         hash(x)
         return True
-    except:
+    except TypeError:
         return False
 
 
-# ANSWER: some object are unhashable, so it's not possible to hash a list
+# ANSWER: a tuple's hash is built from the hashes of its items. Numbers can be hashed.
+# A list can't, because it's mutable: its hash would change after being stored in a dict,
+# and the dict would lose it. So a tuple that holds a list can't be hashed either.

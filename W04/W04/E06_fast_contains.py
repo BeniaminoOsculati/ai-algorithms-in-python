@@ -225,12 +225,13 @@ if __name__ == "__main__":
 
 # ANSWER:
 # 1. E01 has no __contains__ so it's doing a linear search comparing keys one by one
-#    so it's implementing a linear search with O(n)
+#    so it's implementing a linear search with O(n), it walks every bucket including the empty one.
+#    There are more buckets than keys, so it does more work than PairListDict's flat list, and that's why it's slower
 # 2. for the two columns we don't have __contains__ so to check a present key it's linear
 #    scan so the time changes based on where the key is in the array (n/2), for the absent key
-#    the is constant as it should every key present in the array so (n). With the third
-#    column we've the method __contains__ available so it goes straight to the key without
+#    it performs a linear scan checking every key present in the array so (n). With the third
+#    column we've the method __contains__ available so it goes straight to the bucket without
 #    iterating, dropping the time to O(1)
 # 3. Writing __contains__, on the first column we have the hash in place but implementing
-#    this type of strucutre is useful only if you can use in with a direct lookup on the
-#    key, so here it's where __contains__ becomes fundamental
+#    this type of structure is useful only if you can use in with a direct lookup on the
+#    bucket, so here it's where __contains__ becomes fundamental

@@ -61,7 +61,7 @@ def times_table(n):
 # ANSWER: b has to be computed as a column, b has n entries but gets lined up against A's last axis so:
 # A: (n,m)
 # b:   (n,) -> if n and m differ it gets error
-# with the reshape of b it turns into (n,1) which works for the example above for the stretching mecanism
-# for c it works well beacuse numpy is shaping from the right, so shape (m,) is considered (1, m) and so:
+# with the reshape of b it turns into (n,1) which works for the example above for the stretching mechanism
+# for c it works well because numpy is shaping from the right, so shape (m,) is considered (1, m) and so:
 # A: (n,m)
 # c:   (m) -> A's last axis, m == m so it works 

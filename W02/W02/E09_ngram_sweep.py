@@ -107,6 +107,6 @@ if __name__ == "__main__":
 #  n =  8  (k = 7)   84.2%
 #  n =  9  (k = 8)   83.0%
 
-# with a lower number the guess is simple but not so efficient, so not high accuracy
-# on the other hand with too many guess number is to big and difficult to find common paths
-# the "good" solution stays in between
+# given these tests the best n was n = 2 with the higher percentage, the reason big n falls away:
+# each longer context is seen much more rarely, so the model has very few examples to learn from
+# and falls back on the default guess more often. It would need far more data

@@ -62,6 +62,6 @@ def farthest_hops(successors, start):
 
 
 # ANSWER: it is safe as we're visiting with BFS all the nodes, so we're evaluating the distance considering each depth with cost 1
-# and on every stage we already went with the shortest way possible
-# With a graph where the costs are mapped in mminutes we should also keep in mind the cost of the single move on every visit
-# and not only the number of steps made before
+# and on every stage we already went with the shortest way possible.
+# The first route BFS finds has the fewest roads and the distance is never updated.
+# Galway to Roundstone is 105 min via Carna against 70 min via Recess, both 4 roads, so the fix is Dijkstra.
