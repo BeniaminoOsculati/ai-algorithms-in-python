@@ -2,7 +2,7 @@
 
 Personal practice repository for the University of Galway module **Programming and Tools for AI**.
 It is a place to work through the weekly Python exercises and get comfortable with the
-language and its core data structures — nothing here is a library or an application.
+language and its core data structures - nothing here is a library or an application.
 
 ## Layout
 
@@ -21,11 +21,11 @@ W01/
 
 | Week | Topic |
 | ---- | ----- |
-| W00 | Setup check — run the given file and confirm the toolchain works |
-| W01 | Loops, strings, lists — Newton's method, slicing, palindromes, hailstones, Caesar ciphers, GCD |
-| W02 | Dictionaries — inverting, merging, tallies, grouping, plus Aaronson's oracle and n-gram prediction |
-| W03 | Nested structures & recursion — a bill of materials: flattening, recursive sums, paths, JSON I/O |
-| W04 | Hash tables — building `SimpleDict` from scratch: bucket indexing, hashability, collisions, deletion |
+| W00 | Setup check - run the given file and confirm the toolchain works |
+| W01 | Loops, strings, lists - Newton's method, slicing, palindromes, hailstones, Caesar ciphers, GCD |
+| W02 | Dictionaries - inverting, merging, tallies, grouping, plus Aaronson's oracle and n-gram prediction |
+| W03 | Nested structures & recursion - a bill of materials: flattening, recursive sums, paths, JSON I/O |
+| W04 | Hash tables - building `SimpleDict` from scratch: bucket indexing, hashability, collisions, deletion |
 
 Later weeks (graphs, dynamic programming) are already listed in the self-check manifest and
 will appear as the module goes on.
@@ -55,7 +55,7 @@ python W04/selfcheck.py W04                      # the whole week
 python W04/selfcheck.py W04/E02_bucket_index.py  # a single exercise
 ```
 
-An incomplete week is fine — the script just reports what currently passes.
+An incomplete week is fine - the script just reports what currently passes.
 
 ## Requirements
 
