@@ -1,6 +1,6 @@
 """Extension. Produce your own version of the paper.
 
-    python W09/E09_paper.py     # prints the checklist below
+    python3 W09/E09_paper.py     # prints the checklist below
 
 There is no code to write here and no doctest to pass. What you hand in is a
 pdf, and it has to be *yours*: run with a different random seed and every
@@ -17,7 +17,7 @@ THE STEPS
 
  2. Run it again.
 
-        python E01_penguins.py
+        python3 E01_penguins.py
 
     It will notice. The program saves its raw results in results.csv along
     with the seed they came from, so a file written under the old seed is
@@ -76,4 +76,8 @@ if __name__ == "__main__":
     main()
 
 
-# ANSWER: (the QUESTION is at the top of this file)
+# ANSWER: the combination didn't change as it is the same configuration (cats off, norm on, euclidean, k = 5)
+# but the score moved from 0.919 to 0.925.
+# I had to change the normalisation gain, from 13 down to 11 points, and the peak in k (now k = 9)
+# the seed decides which 67 penguins go into the test set and how the other 266 are split into folds.
+# With only 266 birds, a few different penguins in each fold shift the scores by a few points.

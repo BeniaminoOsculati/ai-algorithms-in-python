@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W09/E03_summary.py
+    python3 -m doctest W09/E03_summary.py
 
 No output means every test passed.
 """
@@ -26,7 +26,7 @@ def column_range(df, name):
     >>> column_range(PENGUINS, "bill_mm")
     (39.1, 50.0)
     """
-    return  # YOUR CODE HERE
+    return (float(df[name].min()), float(df[name].max()))
 
 
 def column_mean(df, name):
@@ -37,7 +37,7 @@ def column_mean(df, name):
     >>> column_mean(PENGUINS, "bill_mm")
     44.4
     """
-    return  # YOUR CODE HERE
+    return float(round(df[name].mean(), 2))
 
 
 def spread(df, name):
@@ -52,4 +52,4 @@ def spread(df, name):
     >>> spread(PENGUINS, "mass_g")
     989.57
     """
-    return  # YOUR CODE HERE
+    return float(round(df[name].std(), 2))

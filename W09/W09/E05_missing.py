@@ -2,7 +2,7 @@
 
 Run the tests:
 
-    python -m doctest W09/E05_missing.py
+    python3 -m doctest W09/E05_missing.py
 
 No output means every test passed.
 
@@ -35,7 +35,7 @@ def count_missing(df):
     ...                                                     "bill_mm": 1}
     True
     """
-    return  # YOUR CODE HERE
+    return df.isna().sum().to_dict()
 
 
 def drop_missing(df, column):
@@ -46,7 +46,7 @@ def drop_missing(df, column):
     >>> drop_missing(PENGUINS, "bill_mm")["species"].tolist()
     ['Adelie', 'Gentoo', 'Gentoo', 'Chinstrap']
     """
-    return  # YOUR CODE HERE
+    return df.dropna(subset=[column])
 
 
 def fill_with_median(df, column):
@@ -66,7 +66,10 @@ def fill_with_median(df, column):
     >>> count_missing(PENGUINS)["mass_g"]
     2
     """
-    return  # YOUR CODE HERE
+    new = df.copy()
+    new[column] = new[column].fillna(df[column].median())
+    return new
 
 
-# ANSWER: (the QUESTION is at the top of this file)
+# ANSWER: int the lecture a missing measurement is a missing input and we often just guess
+# a value using imputation, but a missing label can't be imputed so we have to drop those rows
