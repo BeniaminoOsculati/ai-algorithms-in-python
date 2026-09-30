@@ -1,4 +1,4 @@
-# Programming and Tools for AI — Practice
+# Programming and Tools for AI - Practice
 
 Personal practice repository for the University of Galway module **Programming and Tools for AI**.
 It is a place to work through the weekly Python exercises and get comfortable with the
