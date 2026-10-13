@@ -47,4 +47,4 @@ def best_by(df, group, column):
     >>> best_by(RUNS, "setting", "accuracy")
     'norm on'
     """
-    return df.groupby(group)[column].mean().idxmax()
+    return df.groupby(group)[column].mean().idxmax()    #index label of the max mean value
