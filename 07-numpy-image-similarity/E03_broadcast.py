@@ -1,8 +1,8 @@
-"""Drill. Adding arrays whose shapes do not match.
+"""Adding arrays whose shapes do not match.
 
 Run the tests:
 
-    python3 -m doctest W08/E03_broadcast.py
+    python3 -m doctest 07-numpy-image-similarity/E03_broadcast.py
 
 No output means every test passed.
 

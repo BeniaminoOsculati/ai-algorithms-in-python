@@ -1,8 +1,8 @@
-"""Drill. Counting, by hand and with Counter.
+"""Counting, by hand and with Counter.
 
 Run the tests:
 
-    python3 -m doctest W02/E05_tally.py
+    python3 -m doctest 02-dictionaries-ngram-prediction/E05_tally.py
 
 No output means every test passed.
 """

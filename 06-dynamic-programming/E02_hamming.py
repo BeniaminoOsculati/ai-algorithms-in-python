@@ -1,12 +1,12 @@
-"""Drill. Counting the positions where two sequences disagree.
+"""Counting the positions where two sequences disagree.
 
 Run the tests:
 
-    python3 -m doctest W07/E02_hamming.py
+    python3 -m doctest 06-dynamic-programming/E02_hamming.py
 
 No output means every test passed.
 
-Hamming distance is the first thing anyone tries, and the lecture spent Part 1
+Hamming distance is the first thing anyone tries, and the reference program spent a whole section
 showing where it breaks. Write it, then write the version that copes with two
 different lengths.
 """
@@ -44,6 +44,6 @@ def hamming_padded(a, b):
 
 # `zip` stops at the shorter of the two, so `hamming` silently ignores
 # everything past the end of it: hamming("abc", "abcde") is 0. That is why the
-# lecture said Hamming cannot compare sequences of different lengths at all.
+# reference program said Hamming cannot compare sequences of different lengths at all.
 # `itertools.zip_longest` pads the shorter one with None instead, and None
 # equals nothing, so every unmatched item counts as a difference.

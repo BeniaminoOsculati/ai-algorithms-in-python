@@ -1,8 +1,8 @@
-"""Drill. Building a list with append.
+"""Building a list with append.
 
 Run the tests:
 
-    python3 -m doctest W01/E05_squares.py
+    python3 -m doctest 01-python-fundamentals/E05_squares.py
 
 No output means every test passed.
 """

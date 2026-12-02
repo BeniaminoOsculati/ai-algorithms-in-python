@@ -1,8 +1,8 @@
-"""Drill. Read a graph out of a dict, whatever shape the dict is.
+"""Read a graph out of a dict, whatever shape the dict is.
 
 Run the tests:
 
-    python3 -m doctest W06/E02_neighbours.py
+    python3 -m doctest 05-graph-search/E02_neighbours.py
 
 No output means every test passed.
 

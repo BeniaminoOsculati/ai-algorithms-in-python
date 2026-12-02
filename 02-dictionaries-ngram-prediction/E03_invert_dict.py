@@ -1,8 +1,8 @@
-"""Drill. A dict comprehension.
+"""A dict comprehension.
 
 Run the tests:
 
-    python3 -m doctest W02/E03_invert_dict.py
+    python3 -m doctest 02-dictionaries-ngram-prediction/E03_invert_dict.py
 
 No output means every test passed.
 

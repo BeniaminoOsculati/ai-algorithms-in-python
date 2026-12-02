@@ -1,25 +1,25 @@
-"""Drill. Nothing to write here: the only job is to run this file.
+"""Nothing to write here: the only job is to run this file.
 
-This is the whole search program from the lecture, complete: the river
-crossing of Parts 1 to 3, and the Connemara road map of Part 4. Run its tests:
+This is the whole search program, complete: the river
+crossing puzzle, and a Connemara road map with driving times. Run its tests:
 
-    python3 -m doctest W06/E01_river.py
+    python3 -m doctest 05-graph-search/E01_river.py
 
 No output means every test passed.
 
 Then run it as a program, which prints the seven crossings:
 
-    python3 W06/E01_river.py
+    python3 05-graph-search/E01_river.py
 
-and try the variants the lecture used:
+and try the variants the reference program used:
 
-    python3 W06/E01_river.py --explicit   # search the typed-out graph
-    python3 W06/E01_river.py --dfs        # depth-first, not breadth-first
-    python3 W06/E01_river.py --states     # all 16 states, safe or not
-    python3 W06/E01_river.py --route Galway Roundstone
+    python3 05-graph-search/E01_river.py --explicit   # search the typed-out graph
+    python3 05-graph-search/E01_river.py --dfs        # depth-first, not breadth-first
+    python3 05-graph-search/E01_river.py --states     # all 16 states, safe or not
+    python3 05-graph-search/E01_river.py --route Galway Roundstone
 
 Read `bfs_graph` and `bfs` side by side. They differ in one line, and that
-line is the whole idea of the week: a graph you look up in a dict, and a
+line is the whole idea of this project: a graph you look up in a dict, and a
 graph that is computed on demand and never exists all at once.
 
 Then read `bfs_graph` and `dijkstra` side by side. They differ in the
@@ -426,7 +426,7 @@ if __name__ == "__main__":
     from itertools import product
 
     # argparse is not on the syllabus. You never have to write anything like
-    # this; it is here so that every variant in the lecture can be run.
+    # this; it is here so that every variant in the reference version can be run.
     p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     p.add_argument("--explicit", action="store_true",
                    help="search RIVER_GRAPH, the version typed out by hand")

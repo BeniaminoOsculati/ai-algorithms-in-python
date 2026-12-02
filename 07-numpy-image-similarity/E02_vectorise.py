@@ -1,8 +1,8 @@
-"""Drill. One function, a scalar or a whole array.
+"""One function, a scalar or a whole array.
 
 Run the tests:
 
-    python3 -m doctest W08/E02_vectorise.py
+    python3 -m doctest 07-numpy-image-similarity/E02_vectorise.py
 
 No output means every test passed.
 

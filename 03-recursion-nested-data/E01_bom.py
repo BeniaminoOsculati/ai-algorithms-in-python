@@ -1,18 +1,18 @@
-"""Drill. Nothing to write here: the only job is to run this file.
+"""Nothing to write here: the only job is to run this file.
 
-This is the bill of materials from the lecture, complete. Run its tests:
+This is the bill of materials, complete. Run its tests:
 
-    python3 -m doctest W03/E01_bom.py
+    python3 -m doctest 03-recursion-nested-data/E01_bom.py
 
 No output means every test passed.
 
 Then run it as a program, which prints the answers the scrap merchant wanted:
 
-    python3 W03/E01_bom.py
+    python3 03-recursion-nested-data/E01_bom.py
 
 Read `unit_mass` until you are happy that the two cases are right: a part we
 buy returns its own mass, and a part we build sums its children. That is the
-whole of recursion, and everything else this week is a variation on it.
+whole of recursion, and everything else in this project is a variation on it.
 """
 
 import json

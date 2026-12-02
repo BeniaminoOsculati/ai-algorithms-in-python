@@ -1,13 +1,13 @@
-"""Extension. Euclid's algorithm, 300 BC.
+"""Euclid's algorithm, 300 BC.
 
 Run the tests:
 
-    python3 -m doctest W01/E15_gcd.py
+    python3 -m doctest 01-python-fundamentals/E15_gcd.py
 
 No output means every test passed.
 """
 
-# Given: the iterate function from the lecture, with one addition -- a limit on
+# Given: the iterate function, with one addition -- a limit on
 # the number of steps, so that a wrong transform gives up instead of hanging.
 # You do not need to change it.
 def iterate(x, transform, done, max_steps=10000):

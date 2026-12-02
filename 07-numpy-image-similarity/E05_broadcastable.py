@@ -1,8 +1,8 @@
-"""Composition. Deciding whether two arrays can be broadcast together.
+"""Deciding whether two arrays can be broadcast together.
 
 Run the tests:
 
-    python3 -m doctest W08/E05_broadcastable.py
+    python3 -m doctest 07-numpy-image-similarity/E05_broadcastable.py
 
 No output means every test passed.
 

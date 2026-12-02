@@ -1,4 +1,4 @@
-"""When are two images similar? The lecture program, complete and working.
+"""When are two images similar? The reference program, complete and working.
 
 Run it, run its doctests, read it. Nothing here is left for you to write.
 

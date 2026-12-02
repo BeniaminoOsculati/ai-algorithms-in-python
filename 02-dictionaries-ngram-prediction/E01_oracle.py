@@ -1,22 +1,22 @@
-"""Given code. Aaronson's oracle, from the lecture: run it, or import it.
+"""Reference code (provided, not mine). Aaronson's oracle: run it, or import it.
 
 Play against each of the three models in turn, and see which one beats you:
 
-    python3 W02/E01_oracle.py --no-information      # ignores you completely
-    python3 W02/E01_oracle.py --no-3-repeats        # one hand-written rule
-    python3 W02/E01_oracle.py --n-gram 5           # counts, and learns
+    python3 02-dictionaries-ngram-prediction/E01_oracle.py --no-information      # ignores you completely
+    python3 02-dictionaries-ngram-prediction/E01_oracle.py --no-3-repeats        # one hand-written rule
+    python3 02-dictionaries-ngram-prediction/E01_oracle.py --n-gram 5           # counts, and learns
 
 Type f or d as randomly as you can. Any other key ends the game.
 
 The learned counts can outlive the program:
 
-    python3 W02/E01_oracle.py --write me.txt        # save what it learned
-    python3 W02/E01_oracle.py --read me.txt         # start knowing it
-    python3 W02/E01_oracle.py --read-write me.txt   # both: keep improving
+    python3 02-dictionaries-ngram-prediction/E01_oracle.py --write me.txt        # save what it learned
+    python3 02-dictionaries-ngram-prediction/E01_oracle.py --read me.txt         # start knowing it
+    python3 02-dictionaries-ngram-prediction/E01_oracle.py --read-write me.txt   # both: keep improving
 
 Run its tests with:
 
-    python3 -m doctest W02/E01_oracle.py
+    python3 -m doctest 02-dictionaries-ngram-prediction/E01_oracle.py
 
 Nothing in this file is your work, so read as much or as little of it as you
 like. The command line handling at the bottom uses `argparse`, which we do
@@ -167,7 +167,7 @@ def play(predict, counts):
 
 def parse_args(argv=None):
     """Read the command line. See the module docstring for examples.
-    You don't need to read this function. argparse is not examinable.
+    You don't need to read this function. It is just argparse plumbing.
 
     >>> parse_args(["--ngram", "3"]).ngram
     3
@@ -219,7 +219,7 @@ if __name__ == "__main__":
     # An n-gram of length N has a context of length N - 1. `global` is not
     # needed here because this is module level, but note that we are reaching
     # in and changing a module-wide setting -- exactly the kind of thing an
-    # object would hold for us instead. That is Week 4.
+    # object would hold for us instead. See the hash-table SimpleDict class.
     K = args.ngram - 1
 
     counts = Counter()

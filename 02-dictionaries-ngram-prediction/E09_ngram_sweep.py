@@ -1,14 +1,14 @@
-"""Extension. Which value of n is best -- for you? SOLUTION.
+"""Which value of n is best -- for you?
 
 Run the tests:
 
-    python3 -m doctest W02/E09_ngram_sweep.py
+    python3 -m doctest 02-dictionaries-ngram-prediction/E09_ngram_sweep.py
 
 No output means every test passed.
 
 Playing a game takes minutes. Replaying a saved one takes milliseconds, so we
 can try every value of n on the same keypresses and compare them fairly. This
-is what "run an experiment" means, and Week 7 does it properly.
+is what "run an experiment" means, and the ML experiments do it properly.
 
 QUESTION: run the sweep on your own history and write the numbers into the
 comment at the bottom. Which n was best, and why do the big ones fall away?
@@ -19,7 +19,7 @@ from pathlib import Path
 
 DATA = Path(__file__).parent / "data"
 
-# Given: the model from the lecture, with two changes.
+# Given: the model, with two changes.
 #
 #   1. The context length k is an argument, not a global, so one run of the
 #      program can try several values.
@@ -40,7 +40,7 @@ def update(counts, history, key, k):
 def accuracy(history, k):
     """Replay `history` past the model and return the fraction it got right.
 
-    Exactly the lecture's loop: predict, score, learn, move on. The model
+    Exactly the reference version's loop: predict, score, learn, move on. The model
     starts empty and learns as it goes, so it is being tested only on
     keypresses it has not seen -- which is the honest way to do it.
 

@@ -1,12 +1,12 @@
-"""Drill. Boolean masks, and doing the sum along one axis.
+"""Boolean masks, and doing the sum along one axis.
 
 Run the tests:
 
-    python3 -m doctest W08/E04_axis_masks.py
+    python3 -m doctest 07-numpy-image-similarity/E04_axis_masks.py
 
 No output means every test passed.
 
-Two ideas, both from the lecture. Comparing an array to a number gives an
+Two ideas, both. Comparing an array to a number gives an
 array of True and False, which you can count with sum or use as an index.
 And every summarising method takes an axis: axis=0 goes down the columns,
 axis=1 goes along the rows.

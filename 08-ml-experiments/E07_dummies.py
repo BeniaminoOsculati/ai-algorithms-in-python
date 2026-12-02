@@ -1,14 +1,14 @@
-"""Drill. Turning words into numbers a distance can be computed on.
+"""Turning words into numbers a distance can be computed on.
 
 Run the tests:
 
-    python3 -m doctest W09/E07_dummies.py
+    python3 -m doctest 08-ml-experiments/E07_dummies.py
 
 No output means every test passed.
 
 "Gentoo" is not a number, and there is no sensible distance between it and
 "Adelie". One-hot encoding replaces the column with one column per value,
-holding 1 where that was the value and 0 everywhere else. The lecture used
+holding 1 where that was the value and 0 everywhere else. The reference program used
 this on species and island.
 """
 

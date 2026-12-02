@@ -1,8 +1,8 @@
-"""Extension. Turning a colour photo into a grey one, with `@`.
+"""Turning a colour photo into a grey one, with `@`.
 
 Run the tests:
 
-    python3 -m doctest W08/E08_grayscale.py
+    python3 -m doctest 07-numpy-image-similarity/E08_grayscale.py
 
 No output means every test passed. Then run the file itself, which needs
 the photos:

@@ -1,8 +1,8 @@
-"""Composition. Rotation, in one line, with slicing.
+"""Rotation, in one line, with slicing.
 
 Run the tests:
 
-    python3 -m doctest W01/E11_rotate.py
+    python3 -m doctest 01-python-fundamentals/E11_rotate.py
 
 No output means every test passed.
 """
@@ -11,7 +11,7 @@ No output means every test passed.
 def rotate(s, k):
     """Move the first k items of s to the end.
 
-    This is the trick that made the cipher easy in the lecture. It works on
+    This is the trick that made the cipher easy in the reference version. It works on
     a list as well as a string. If k is bigger than s, wrap around.
 
     >>> rotate("abcdef", 2)

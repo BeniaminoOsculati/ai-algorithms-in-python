@@ -1,8 +1,8 @@
-"""Drill. Splitting a table into groups and summarising each one.
+"""Splitting a table into groups and summarising each one.
 
 Run the tests:
 
-    python3 -m doctest W09/E04_groups.py
+    python3 -m doctest 08-ml-experiments/E04_groups.py
 
 No output means every test passed.
 

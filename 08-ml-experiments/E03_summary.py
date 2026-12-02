@@ -1,8 +1,8 @@
-"""Drill. Summarising a column down to one or two numbers.
+"""Summarising a column down to one or two numbers.
 
 Run the tests:
 
-    python3 -m doctest W09/E03_summary.py
+    python3 -m doctest 08-ml-experiments/E03_summary.py
 
 No output means every test passed.
 """

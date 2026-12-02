@@ -1,8 +1,8 @@
-"""Drill. The one line the whole week rests on.
+"""The one line the whole hash table rests on.
 
 Run the tests:
 
-    python3 -m doctest W04/E02_bucket_index.py
+    python3 -m doctest 04-hash-tables/E02_bucket_index.py
 
 No output means every test passed.
 """

@@ -1,8 +1,8 @@
-"""Drill. defaultdict, for collecting rather than counting.
+"""defaultdict, for collecting rather than counting.
 
 Run the tests:
 
-    python3 -m doctest W02/E06_group_by.py
+    python3 -m doctest 02-dictionaries-ngram-prediction/E06_group_by.py
 
 No output means every test passed.
 """

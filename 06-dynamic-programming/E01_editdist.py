@@ -1,18 +1,18 @@
-"""Drill. Nothing to write here: the only job is to run this file.
+"""Nothing to write here: the only job is to run this file.
 
-This is the whole program from the lecture: the edit-distance table of Part 2,
+This is the whole reference program: the edit-distance table of Part 2,
 the traceback of Part 3, and dynamic time warping from Part 4. Run its tests:
 
-    python3 -m doctest W07/E01_editdist.py
+    python3 -m doctest 06-dynamic-programming/E01_editdist.py
 
 No output means every test passed.
 
 Then run it as a program:
 
-    python3 W07/E01_editdist.py                  # kitten -> sitting
-    python3 W07/E01_editdist.py cat cart         # any pair of words
-    python3 W07/E01_editdist.py --fib 30         # the trap, timed
-    python3 W07/E01_editdist.py --dtw            # two walking speeds
+    python3 06-dynamic-programming/E01_editdist.py                  # kitten -> sitting
+    python3 06-dynamic-programming/E01_editdist.py cat cart         # any pair of words
+    python3 06-dynamic-programming/E01_editdist.py --fib 30         # the trap, timed
+    python3 06-dynamic-programming/E01_editdist.py --dtw            # two walking speeds
 
 Read `fib_slow` and `fib_cached` side by side. They differ in one line, and
 that line takes thirty million calls down to thirty-one.

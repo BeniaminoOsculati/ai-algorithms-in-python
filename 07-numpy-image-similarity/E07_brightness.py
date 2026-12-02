@@ -1,8 +1,8 @@
-"""Extension. Sorting the photos from darkest to brightest.
+"""Sorting the photos from darkest to brightest.
 
 Run the tests:
 
-    python3 -m doctest W08/E07_brightness.py
+    python3 -m doctest 07-numpy-image-similarity/E07_brightness.py
 
 No output means every test passed. Then run the file itself, which needs
 the photos:

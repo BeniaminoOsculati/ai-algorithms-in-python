@@ -1,13 +1,13 @@
-"""Composition. The same walk down the tree, a different question.
+"""The same walk down the tree, a different question.
 
 Run the tests:
 
-    python3 -m doctest W03/E05_count_parts.py
+    python3 -m doctest 03-recursion-nested-data/E05_count_parts.py
 
 No output means every test passed.
 """
 
-# Given: the bicycle from the lecture. You do not need to change it.
+# Given: the bicycle. You do not need to change it.
 bicycle = {
     "name": "bicycle", "qty": 1, "children": [
         {"name": "wheel", "qty": 2, "children": [
@@ -27,7 +27,7 @@ bicycle = {
 def count_parts(node):
     """Return how many physical parts are inside one of node.
 
-    The lecture's parts() returned one dict per line in the bill, eight of
+    The reference version's parts() returned one dict per line in the bill, eight of
     them. This counts the things you would actually unpack from the box.
     A part you buy is one part; a part you build is everything inside it,
     each child counted qty times -- the same shape as unit_mass.

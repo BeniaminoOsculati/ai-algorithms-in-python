@@ -1,12 +1,12 @@
-"""Composition. Using a classifier: make one, fit it, predict, score.
+"""Using a classifier: make one, fit it, predict, score.
 
 Run the tests:
 
-    python3 -m doctest W09/E08_estimator.py
+    python3 -m doctest 08-ml-experiments/E08_estimator.py
 
 No output means every test passed.
 
-The classifier is the one from the lecture, imported rather than copied.
+The classifier is the one, imported rather than copied.
 Every scikit-learn estimator has the same four moves, and once you know them
 on one you know them on all of them:
 

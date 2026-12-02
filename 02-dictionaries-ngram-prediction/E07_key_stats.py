@@ -1,8 +1,8 @@
-"""Composition. How un-random is a sequence of keypresses? SOLUTION.
+"""How un-random is a sequence of keypresses?
 
 Run the tests:
 
-    python3 -m doctest W02/E07_key_stats.py
+    python3 -m doctest 02-dictionaries-ngram-prediction/E07_key_stats.py
 
 No output means every test passed.
 

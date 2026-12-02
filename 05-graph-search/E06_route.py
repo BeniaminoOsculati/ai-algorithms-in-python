@@ -1,8 +1,8 @@
-"""Extension. What "fewest roads" costs you, in minutes.
+"""What "fewest roads" costs you, in minutes.
 
 Run the tests:
 
-    python3 -m doctest W06/E06_route.py
+    python3 -m doctest 05-graph-search/E06_route.py
 
 No output means every test passed.
 

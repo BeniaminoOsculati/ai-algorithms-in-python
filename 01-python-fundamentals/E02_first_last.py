@@ -1,8 +1,8 @@
-"""Drill. Indexing, and returning a tuple.
+"""Indexing, and returning a tuple.
 
 Run the tests:
 
-    python3 -m doctest W01/E02_first_last.py
+    python3 -m doctest 01-python-fundamentals/E02_first_last.py
 
 No output means every test passed.
 """

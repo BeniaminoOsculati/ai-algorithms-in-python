@@ -1,19 +1,19 @@
-"""Drill. Getting rows and columns out of a table.
+"""Getting rows and columns out of a table.
 
 Run the tests:
 
-    python3 -m doctest W09/E02_select.py
+    python3 -m doctest 08-ml-experiments/E02_select.py
 
 No output means every test passed.
 
 A DataFrame is a table: named columns, each holding one kind of thing, and
-rows that line up across them. Everything this week starts here.
+rows that line up across them. Everything in this project starts here.
 """
 
 import pandas as pd
 
 # Given: a tiny table to practise on. Five penguins, four of the columns the
-# lecture used.
+# reference program used.
 PENGUINS = pd.DataFrame({
     "species": ["Adelie", "Adelie", "Gentoo", "Gentoo", "Chinstrap"],
     "island": ["Dream", "Biscoe", "Biscoe", "Biscoe", "Dream"],

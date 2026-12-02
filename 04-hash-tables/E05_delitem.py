@@ -1,8 +1,8 @@
-"""Composition. Finish the data model: make `del d[k]` work.
+"""Finish the data model: make `del d[k]` work.
 
 Run the tests:
 
-    python3 -m doctest W04/E05_delitem.py
+    python3 -m doctest 04-hash-tables/E05_delitem.py
 
 No output means every test passed.
 

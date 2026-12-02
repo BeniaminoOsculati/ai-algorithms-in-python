@@ -1,8 +1,8 @@
-"""Composition. Spelling suggestions.
+"""Spelling suggestions.
 
 Run the tests:
 
-    python3 -m doctest W07/E05_spell.py
+    python3 -m doctest 06-dynamic-programming/E05_spell.py
 
 No output means every test passed.
 

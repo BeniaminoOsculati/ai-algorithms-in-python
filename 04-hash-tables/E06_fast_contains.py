@@ -1,13 +1,13 @@
-"""Extension. Make `k in d` fast, and prove that you did.
+"""Make `k in d` fast, and prove that you did.
 
 Run the tests:
 
-    python3 -m doctest W04/E06_fast_contains.py
+    python3 -m doctest 04-hash-tables/E06_fast_contains.py
 
 No output means every test passed. Then run it as a program to get the table
 you need for the answer at the bottom:
 
-    python3 W04/E06_fast_contains.py
+    python3 04-hash-tables/E06_fast_contains.py
 
 E01 left one method out of SimpleDict on purpose. `key in d` works anyway,
 because Python falls back on `__iter__` and compares every key in turn -- so

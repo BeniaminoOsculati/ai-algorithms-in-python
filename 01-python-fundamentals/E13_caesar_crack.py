@@ -1,8 +1,8 @@
-"""Extension. Letting the computer pick the right decoding.
+"""Letting the computer pick the right decoding.
 
 Run the tests:
 
-    python3 -m doctest W01/E13_caesar_crack.py
+    python3 -m doctest 01-python-fundamentals/E13_caesar_crack.py
 
 No output means every test passed.
 
@@ -10,7 +10,7 @@ QUESTION: crack fails on the short message below. Why? What would you
 need in order to fix it? Write your answer in the comment at the bottom.
 """
 
-# Given: the cipher from the lecture. You do not need to change it.
+# Given: the cipher. You do not need to change it.
 ALPHABET = "abcdefghijklmnopqrstuvwxyz"
 
 

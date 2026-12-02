@@ -1,8 +1,8 @@
-"""Extension. Each algorithm on the other one's data.
+"""Each algorithm on the other one's data.
 
 Run the tests:
 
-    python3 -m doctest W07/E06_wrong_tool.py
+    python3 -m doctest 06-dynamic-programming/E06_wrong_tool.py
 
 No output means every test passed.
 

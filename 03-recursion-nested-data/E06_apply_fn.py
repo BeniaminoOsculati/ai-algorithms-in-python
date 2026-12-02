@@ -1,8 +1,8 @@
-"""Composition. Write map yourself, twice: eagerly, then lazily.
+"""Write map yourself, twice: eagerly, then lazily.
 
 Run the tests:
 
-    python3 -m doctest W03/E06_apply_fn.py
+    python3 -m doctest 03-recursion-nested-data/E06_apply_fn.py
 
 No output means every test passed.
 
@@ -25,7 +25,7 @@ def apply_fn_to_list(fn, L):
     """Return a new list holding fn(x) for every x in L.
 
     One line, with a list comprehension. `fn` is a function passed as an
-    argument, like `keep` in the lecture and `key` in `sorted`.
+    argument, like `keep` in the reference version and `key` in `sorted`.
 
     >>> apply_fn_to_list(len, ["a", "bb", "ccc"])
     [1, 2, 3]

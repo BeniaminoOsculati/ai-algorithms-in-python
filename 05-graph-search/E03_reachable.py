@@ -1,8 +1,8 @@
-"""Composition. Search with no goal: where could we possibly get to? SOLUTION.
+"""Search with no goal: where could we possibly get to?
 
 Run the tests:
 
-    python3 -m doctest W06/E03_reachable.py
+    python3 -m doctest 05-graph-search/E03_reachable.py
 
 No output means every test passed.
 

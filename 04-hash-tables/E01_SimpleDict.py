@@ -1,18 +1,18 @@
-"""Drill. You don't need to write anything, just run this file.
+"""You don't need to write anything, just run this file.
 
-This file contains two classes discussed in the lecture: 
+This file contains two classes: 
 * PairListDict (easy to write but inefficient) and 
 * SimpleDict (more complicated but quite efficient for a Python implementation)
 
 To run tests:
 
-    python3 -m doctest W04/E01_SimpleDict.py
+    python3 -m doctest 04-hash-tables/E01_SimpleDict.py
 
 (Remember, if there is no output, everything passed.)
 
 To run the file as a program, which will run the timing tests:
 
-    python3 W04/E01_SimpleDict.py
+    python3 04-hash-tables/E01_SimpleDict.py
 
 """
 
@@ -200,7 +200,7 @@ class SimpleDict:
         return self.n
 
     def __iter__(self):
-        """Make `for k in d` work. A generator, as in Week 3.
+        """Make `for k in d` work. A generator, as in the recursion examples.
 
         >>> d = SimpleDict()
         >>> d["cat"] = 4

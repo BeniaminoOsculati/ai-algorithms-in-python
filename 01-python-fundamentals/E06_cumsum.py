@@ -1,8 +1,8 @@
-"""Drill. The accumulator pattern.
+"""The accumulator pattern.
 
 Run the tests:
 
-    python3 -m doctest W01/E06_cumsum.py
+    python3 -m doctest 01-python-fundamentals/E06_cumsum.py
 
 No output means every test passed.
 """

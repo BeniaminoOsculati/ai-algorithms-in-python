@@ -1,8 +1,8 @@
-"""Drill. Slicing with a step.
+"""Slicing with a step.
 
 Run the tests:
 
-    python3 -m doctest W01/E08_palindrome.py
+    python3 -m doctest 01-python-fundamentals/E08_palindrome.py
 
 No output means every test passed.
 """

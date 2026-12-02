@@ -1,8 +1,8 @@
-"""Drill. sorted with a key, and the classic sort bug.
+"""sorted with a key, and the classic sort bug.
 
 Run the tests:
 
-    python3 -m doctest W03/E02_sort_by_key.py
+    python3 -m doctest 03-recursion-nested-data/E02_sort_by_key.py
 
 No output means every test passed.
 

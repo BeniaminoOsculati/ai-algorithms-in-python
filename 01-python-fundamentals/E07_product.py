@@ -1,8 +1,8 @@
-"""Drill. Python has sum() built in, but not product().
+"""Python has sum() built in, but not product().
 
 Run the tests:
 
-    python3 -m doctest W01/E07_product.py
+    python3 -m doctest 01-python-fundamentals/E07_product.py
 
 No output means every test passed.
 """

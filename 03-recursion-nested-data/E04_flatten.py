@@ -1,8 +1,8 @@
-"""Drill. The same walk, collecting instead of adding.
+"""The same walk, collecting instead of adding.
 
 Run the tests:
 
-    python3 -m doctest W03/E04_flatten.py
+    python3 -m doctest 03-recursion-nested-data/E04_flatten.py
 
 No output means every test passed.
 """

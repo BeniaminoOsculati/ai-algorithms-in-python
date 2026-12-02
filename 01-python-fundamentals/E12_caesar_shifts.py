@@ -1,13 +1,13 @@
-"""Extension. Breaking the cipher by brute force.
+"""Breaking the cipher by brute force.
 
 Run the tests:
 
-    python3 -m doctest W01/E12_caesar_shifts.py
+    python3 -m doctest 01-python-fundamentals/E12_caesar_shifts.py
 
 No output means every test passed.
 """
 
-# Given: the cipher from the lecture. You do not need to change it.
+# Given: the cipher. You do not need to change it.
 ALPHABET = "abcdefghijklmnopqrstuvwxyz"
 
 

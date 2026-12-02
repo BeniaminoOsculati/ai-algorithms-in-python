@@ -1,12 +1,12 @@
-"""Drill. Fibonacci from the bottom up.
+"""Fibonacci from the bottom up.
 
 Run the tests:
 
-    python3 -m doctest W07/E03_fib_table.py
+    python3 -m doctest 06-dynamic-programming/E03_fib_table.py
 
 No output means every test passed.
 
-The lecture's `fib_slow` is exponential because it asks the same questions over
+The reference version's `fib_slow` is exponential because it asks the same questions over
 and over. Fill a table instead, smallest first, so each answer is computed
 once. Then notice how little of that table you actually needed.
 """

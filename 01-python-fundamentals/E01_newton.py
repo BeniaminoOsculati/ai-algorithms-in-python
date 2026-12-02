@@ -1,15 +1,15 @@
-"""Drill. Nothing to write here: the only job is to run this file.
+"""Nothing to write here: the only job is to run this file.
 
-This is Newton's algorithm from the lecture, complete. Run its tests:
+This is Newton's algorithm, complete. Run its tests:
 
-    python3 -m doctest W01/E01_newton.py
+    python3 -m doctest 01-python-fundamentals/E01_newton.py
 
 No output means every test passed. That silence is the whole point: doctest
 only speaks up when something is wrong.
 
 Now make it speak. Change the 1.414214 below to 1.5, run it again, and read
 what it prints -- expected, got, and the line it came from. Then change it
-back. That is the output you will be reading all semester.
+back. That is the output you will be reading a lot.
 """
 
 

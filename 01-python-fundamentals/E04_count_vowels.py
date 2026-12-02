@@ -1,8 +1,8 @@
-"""Drill. Looping over a string.
+"""Looping over a string.
 
 Run the tests:
 
-    python3 -m doctest W01/E04_count_vowels.py
+    python3 -m doctest 01-python-fundamentals/E04_count_vowels.py
 
 No output means every test passed.
 """

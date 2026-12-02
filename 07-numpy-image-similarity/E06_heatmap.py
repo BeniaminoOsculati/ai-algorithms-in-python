@@ -1,8 +1,8 @@
-"""Extension. Every pair of photos at once, drawn as a heatmap.
+"""Every pair of photos at once, drawn as a heatmap.
 
 Run the tests:
 
-    python3 -m doctest W08/E06_heatmap.py
+    python3 -m doctest 07-numpy-image-similarity/E06_heatmap.py
 
 No output means every test passed. Then run the file itself to write
 distances.png, which needs the photos:
@@ -10,7 +10,7 @@ distances.png, which needs the photos:
     python3 prep_data.py
     python3 E06_heatmap.py
 
-The lecture compared one photo against all the others. Here we want all
+The reference program compared one photo against all the others. Here we want all
 against all: an n by n table whose entry (i, j) is the distance from photo i
 to photo j. Writing that yourself would mean a loop inside a loop, so we
 meet the built-in instead. scipy.spatial.distance.cdist takes two matrices

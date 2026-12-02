@@ -1,13 +1,13 @@
-"""Extension. Carrying information down the recursion.
+"""Carrying information down the recursion.
 
 Run the tests:
 
-    python3 -m doctest W03/E07_part_paths.py
+    python3 -m doctest 03-recursion-nested-data/E07_part_paths.py
 
 No output means every test passed.
 """
 
-# Given: the bicycle from the lecture. You do not need to change it.
+# Given: the bicycle. You do not need to change it.
 bicycle = {
     "name": "bicycle", "qty": 1, "children": [
         {"name": "wheel", "qty": 2, "children": [
@@ -30,7 +30,7 @@ def part_paths(node, prefix=""):
     Everything so far has passed answers back up the tree. This passes
     something down: each call builds the path of the node it is looking at
     and hands it to its children, exactly as depth was handed down in the
-    lecture's debugging version of unit_mass.
+    reference debugging version of unit_mass.
 
     prefix is where the caller is; do not set it yourself when you call
     part_paths from outside.

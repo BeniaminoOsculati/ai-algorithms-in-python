@@ -1,12 +1,12 @@
-"""Composition. Edit distance in one row.
+"""Edit distance in one row.
 
 Run the tests:
 
-    python3 -m doctest W07/E04_one_row.py
+    python3 -m doctest 06-dynamic-programming/E04_one_row.py
 
 No output means every test passed.
 
-The lecture showed that `D[i][j]` needs only two cells from the row above and
+The reference program showed that `D[i][j]` needs only two cells from the row above and
 the one immediately to its left. So the whole table is never needed: two lists
 are enough, the row we finished and the row we are building.
 
@@ -33,7 +33,7 @@ def levenshtein_row(a, b):
     >>> levenshtein_row("", "")
     0
 
-    It must agree with the lecture's table version everywhere:
+    It must agree with the full-table version everywhere:
 
     >>> pairs = [("kitten", "sitting"), ("flaw", "lawn"), ("", "abc")]
     >>> all(levenshtein_row(a, b) == levenshtein(a, b) for a, b in pairs)

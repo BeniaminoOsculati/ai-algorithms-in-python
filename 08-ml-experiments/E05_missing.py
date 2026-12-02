@@ -1,8 +1,8 @@
-"""Drill. Missing values, and the two different things to do about them.
+"""Missing values, and the two different things to do about them.
 
 Run the tests:
 
-    python3 -m doctest W09/E05_missing.py
+    python3 -m doctest 08-ml-experiments/E05_missing.py
 
 No output means every test passed.
 
@@ -10,7 +10,7 @@ Real tables have holes in them. Pandas writes a hole as NaN, which is a
 float meaning "not a number", and it is not equal to anything -- including
 itself -- so you cannot test for it with ==. Use .isna() instead.
 
-QUESTION: the lecture dropped the penguins whose sex was not recorded, but
+QUESTION: the reference program dropped the penguins whose sex was not recorded, but
 filled in nothing. Why is filling in a missing *measurement* reasonable,
 while filling in a missing *label* is not? Answer in the comment at the
 bottom of this file.
@@ -71,5 +71,5 @@ def fill_with_median(df, column):
     return new
 
 
-# ANSWER: int the lecture a missing measurement is a missing input and we often just guess
+# ANSWER: in the reference program a missing measurement is a missing input and we often just guess
 # a value using imputation, but a missing label can't be imputed so we have to drop those rows

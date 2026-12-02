@@ -1,8 +1,8 @@
-"""Drill. Building a new dict instead of changing an old one.
+"""Building a new dict instead of changing an old one.
 
 Run the tests:
 
-    python3 -m doctest W02/E04_merge.py
+    python3 -m doctest 02-dictionaries-ngram-prediction/E04_merge.py
 
 No output means every test passed.
 """

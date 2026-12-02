@@ -1,8 +1,8 @@
-"""Drill. Ask an object whether it could be a dictionary key.
+"""Ask an object whether it could be a dictionary key.
 
 Run the tests:
 
-    python3 -m doctest W04/E03_is_hashable.py
+    python3 -m doctest 04-hash-tables/E03_is_hashable.py
 
 No output means every test passed.
 

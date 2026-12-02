@@ -1,4 +1,4 @@
-"""Can you sex a penguin from four measurements? The lecture program, complete.
+"""Can you sex a penguin from four measurements? The reference program, complete.
 
 Run it, run its doctests, read it. Nothing here is left for you to write.
 
@@ -38,20 +38,6 @@ Four factors, crossed:
 
 The response is accuracy. The doctests below use small hand-made arrays,
 except where they are explicitly about the data file.
-
-After running this code, we can go to Overleaf to create a pdf document.
-Here is my document, which you can view.
-If you generate new figures or tables, or you want to change the text,
-you can fork to your own Overleaf account. This is then a complete 
-practice / demo for your research project later in the programme (ie,
-not part of Programming and Tools for AI).
-
-Go there, fork it to your own account, put your own name on it in place of
-mine, and export the pdf. If you change the experiment, run this program
-again and upload the three files it writes that the paper uses --- table1.tex,
-table2.tex and accuracy.pdf --- over the ones already there.
-
-https://www.overleaf.com/project/6ab11100f078f79356e41ce6/share#8bf10abbbec8e47045e27ab54789fe163c2ec0756f485f63
 
 """
 
@@ -107,7 +93,7 @@ METRICS = {"euclidean": "euclidean",
            "manhattan": "cityblock",
            "chebyshev": "chebyshev"}
 
-SEED = 26104723
+SEED = 42
 # Deliberately not equal. 5 and 5 would give "5 folds, 5 repeats, 25
 # scores", and every one of those numbers could be mistaken for another.
 SPLITS, REPEATS = 5, 6          # 30 scores per cell: see protocol() below
@@ -206,7 +192,7 @@ def clean(raw, use_categoricals=True):
 #   4. Inheriting from BaseEstimator gets get_params and set_params for free,
 #      and from ClassifierMixin gets score (accuracy). We write neither.
 #
-# Week 8 already wrote most of this. distances_to and most_similar in
+# The NumPy image-similarity project already wrote most of this. distances_to and most_similar in
 # E01_photos.py found the rows nearest a query row using np.argsort. All that
 # is new here is that the rows have labels, and the neighbours vote.
 
@@ -257,7 +243,7 @@ class KNN(BaseEstimator, ClassifierMixin):
     def predict(self, X):
         """One label per row of X, by majority vote of its k nearest rows.
 
-        cdist is Week 8's closing built-in: every query row against every
+        cdist is the NumPy project's closing built-in: every query row against every
         training row in one call, giving a (n_query, n_train) matrix. Then
         argsort along each row puts the nearest training rows first, exactly
         as most_similar did, and the first k of them are the voters.

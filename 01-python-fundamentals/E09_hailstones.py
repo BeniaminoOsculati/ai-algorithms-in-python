@@ -1,8 +1,8 @@
-"""Composition. Hailstone sequences.
+"""Hailstone sequences.
 
 Run the tests:
 
-    python3 -m doctest W01/E09_hailstones.py
+    python3 -m doctest 01-python-fundamentals/E09_hailstones.py
 
 No output means every test passed.
 """

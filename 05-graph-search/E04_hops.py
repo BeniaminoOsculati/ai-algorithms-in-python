@@ -1,8 +1,8 @@
-"""Composition. How far is everywhere, in moves? SOLUTION.
+"""How far is everywhere, in moves?
 
 Run the tests:
 
-    python3 -m doctest W06/E04_hops.py
+    python3 -m doctest 05-graph-search/E04_hops.py
 
 No output means every test passed.
 

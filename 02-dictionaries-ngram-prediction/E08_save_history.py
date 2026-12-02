@@ -1,12 +1,12 @@
-"""Extension. Keep your keypresses, so you can experiment on them later.
+"""Keep your keypresses, so you can experiment on them later.
 
 Run the tests:
 
-    python3 -m doctest W02/E08_save_history.py
+    python3 -m doctest 02-dictionaries-ngram-prediction/E08_save_history.py
 
 No output means every test passed.
 
-The lecture saved the *model* (the n-gram counts). This saves the *data* (what
+The reference program saved the *model* (the n-gram counts). This saves the *data* (what
 you actually typed), which is more useful: from the data you can rebuild any
 model you like, but from a model you cannot get the data back.
 
@@ -23,8 +23,8 @@ from pathlib import Path
 DATA = Path(__file__).parent / "data"
 
 
-def history_path(student_id):
-    """Return the file this student's sessions are saved in.
+def history_path(player_id):
+    """Return the file this player's sessions are saved in.
 
     >>> history_path("12345678").name
     'history_12345678.txt'
@@ -34,11 +34,11 @@ def history_path(student_id):
     >>> history_path("12345678").parent.name
     'data'
     """
-    return  DATA / f"history_{student_id}.txt"
+    return  DATA / f"history_{player_id}.txt"
 
 
-def save_history(history, student_id):
-    """Append one session to this student's file, as a single line.
+def save_history(history, player_id):
+    """Append one session to this player's file, as a single line.
 
     Use mode "a", not "w": a second session must not delete the first.
 
@@ -49,12 +49,12 @@ def save_history(history, student_id):
     ddff
     >>> history_path("testA").unlink()
     """
-    with open(history_path(student_id), "a") as f:
+    with open(history_path(player_id), "a") as f:
         f.write(f"{history}\n")
 
 
-def load_histories(student_id):
-    """Return this student's sessions, oldest first, as a list of strings.
+def load_histories(player_id):
+    """Return this player's sessions, oldest first, as a list of strings.
 
     Each line of the file is one session. Strip the newline off the end.
 
@@ -64,21 +64,21 @@ def load_histories(student_id):
     ['fdfd', 'ddff']
     >>> history_path("testB").unlink()
 
-    A student who has never played has no file, and so no sessions. That is
+    A player who has never played has no file, and so no sessions. That is
     not an error:
 
     >>> load_histories("nobody_at_all")
     []
     """
-    path = history_path(student_id)
+    path = history_path(player_id)
     if not path.exists():
         return []
     with open(path) as f:
         return [line.strip() for line in f]
 
 
-def total_keys(student_id):
-    """How many keypresses this student has contributed, over all sessions.
+def total_keys(player_id):
+    """How many keypresses this player has contributed, over all sessions.
 
     >>> save_history("fdfd", "testC")
     >>> save_history("ddffdd", "testC")
@@ -90,6 +90,6 @@ def total_keys(student_id):
     0
     """
     sum = 0
-    for session in load_histories(student_id):
+    for session in load_histories(player_id):
         sum += len(session)
     return sum

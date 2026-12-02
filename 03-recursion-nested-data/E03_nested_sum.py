@@ -1,8 +1,8 @@
-"""Drill. Recursion, on the simplest possible nested data.
+"""Recursion, on the simplest possible nested data.
 
 Run the tests:
 
-    python3 -m doctest W03/E03_nested_sum.py
+    python3 -m doctest 03-recursion-nested-data/E03_nested_sum.py
 
 No output means every test passed.
 """

@@ -1,8 +1,8 @@
-"""Composition. Go and find a collision.
+"""Go and find a collision.
 
 Run the tests:
 
-    python3 -m doctest W04/E04_string_collision.py
+    python3 -m doctest 04-hash-tables/E04_string_collision.py
 
 No output means every test passed.
 

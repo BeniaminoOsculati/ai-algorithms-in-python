@@ -1,13 +1,13 @@
-"""Composition. The same problem, using iterate.
+"""The same problem, using iterate.
 
 Run the tests:
 
-    python3 -m doctest W01/E10_hailstones_iterate.py
+    python3 -m doctest 01-python-fundamentals/E10_hailstones_iterate.py
 
 No output means every test passed.
 """
 
-# Given: the iterate function from the lecture, with one addition -- a limit on
+# Given: the iterate function, with one addition -- a limit on
 # the number of steps, so that a wrong transform gives up instead of hanging.
 # You do not need to change it.
 def iterate(x, transform, done, max_steps=10000):

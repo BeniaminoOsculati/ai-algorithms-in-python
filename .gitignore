@@ -219,6 +219,12 @@ __marimo__/
 
 .DS_Store
 
-# W08: downloaded photos and generated plots
-W08/W08/data/
-W08/W08/*.png
+# Image similarity: downloaded photos and generated plots
+07-numpy-image-similarity/data/
+07-numpy-image-similarity/*.png
+
+# ML experiments: generated results, tables and figures
+08-ml-experiments/results.csv
+08-ml-experiments/table*.csv
+08-ml-experiments/table*.tex
+08-ml-experiments/accuracy.p*

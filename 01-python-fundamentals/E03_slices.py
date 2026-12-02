@@ -1,8 +1,8 @@
-"""Drill. Slicing.
+"""Slicing.
 
 Run the tests:
 
-    python3 -m doctest W01/E03_slices.py
+    python3 -m doctest 01-python-fundamentals/E03_slices.py
 
 No output means every test passed.
 """

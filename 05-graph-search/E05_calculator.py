@@ -1,8 +1,8 @@
-"""Extension. A three-button calculator, and an infinite graph.
+"""A three-button calculator, and an infinite graph.
 
 Run the tests:
 
-    python3 -m doctest W06/E05_calculator.py
+    python3 -m doctest 05-graph-search/E05_calculator.py
 
 No output means every test passed.
 

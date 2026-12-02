@@ -1,8 +1,8 @@
-"""Extension. The bill of materials as a file you can change.
+"""The bill of materials as a file you can change.
 
 Run the tests:
 
-    python3 -m doctest W03/E08_bom_json.py
+    python3 -m doctest 03-recursion-nested-data/E08_bom_json.py
 
 No output means every test passed.
 """
@@ -13,7 +13,7 @@ from pathlib import Path
 DATA = Path(__file__).parent / "data"
 
 
-# Given: unit_mass from the lecture, with the extra argument promised there.
+# Given: unit_mass, with the extra argument promised there.
 # key says which number to add up, so the same function weighs or prices.
 # You do not need to change it.
 def everything(node):

@@ -1,8 +1,8 @@
-"""Drill. Looking up a key that might not be there.
+"""Looking up a key that might not be there.
 
 Run the tests:
 
-    python3 -m doctest W02/E02_get_or.py
+    python3 -m doctest 02-dictionaries-ngram-prediction/E02_get_or.py
 
 No output means every test passed.
 """
